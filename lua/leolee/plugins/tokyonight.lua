@@ -5,4 +5,5 @@ vim.pack.add({
     },
 })
 
-vim.cmd[[colorscheme tokyonight]]
+vim.cmd [[colorscheme tokyonight]]
+

@@ -1,6 +1,6 @@
 vim.pack.add({
     {
-	src = 'https://github.com/mbbill/undotree',
+        src = 'https://github.com/mbbill/undotree',
     }
 })
 

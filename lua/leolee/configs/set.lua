@@ -1,3 +1,5 @@
+vim.cmd('language en_US')
+
 vim.opt.nu = true
 vim.opt.relativenumber = true
 

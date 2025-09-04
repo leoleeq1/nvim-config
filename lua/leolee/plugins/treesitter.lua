@@ -54,8 +54,8 @@ vim.api.nvim_create_autocmd('PackChanged', {
 vim.api.nvim_create_autocmd('FileType', {
     pattern = { '<filetype>' },
     callback = function()
-	vim.treesitter.start()
-	vim.wo.foldepxr = 'v:lua.vim.treesitter.foldexpr()'
-	vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+        vim.treesitter.start()
+        vim.wo.foldepxr = 'v:lua.vim.treesitter.foldexpr()'
+        vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
     end
 })
