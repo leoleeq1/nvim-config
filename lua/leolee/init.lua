@@ -5,6 +5,7 @@ require('leolee.configs.set')
 -- plugins
 require('leolee.plugins.default')
 require('leolee.plugins.treesitter')
+require('leolee.plugins.comment')
 require('leolee.plugins.undotree')
 require('leolee.plugins.fugitive')
 require('leolee.plugins.tokyonight')
